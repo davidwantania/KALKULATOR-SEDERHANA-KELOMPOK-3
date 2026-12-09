@@ -29,7 +29,27 @@ _Belum diisi — bagian Quentin._
 ## Dokumentasi Teknis
 
 ### Flowchart
-_Belum diisi — bagian Adila._
+Diagram alur program utama (dirender otomatis oleh GitHub):
+
+```mermaid
+flowchart TD
+    A(["Mulai"]) --> B["Tampilkan banner dan menu utama"]
+    B --> C["Pengguna memasukkan pilihan menu 0-12"]
+    C --> D{"Pilihan valid?"}
+    D -->|"Tidak"| C
+    D -->|"Ya"| E{"Pilihan = 0?"}
+    E -->|"Ya"| Z(["Selesai"])
+    E -->|"Tidak"| F{"Jenis menu"}
+    F -->|"1-9 Perhitungan"| G["Pengguna memasukkan angka (divalidasi)"]
+    F -->|"10-12 Riwayat"| K["Lihat, simpan, atau hapus riwayat"]
+    G --> H{"Perhitungan berhasil?"}
+    H -->|"Ya"| I["Tampilkan hasil dan catat ke riwayat"]
+    H -->|"Tidak"| J["Tampilkan pesan error"]
+    I --> B
+    J --> B
+    K --> B
+```
+
 
 ### Penjelasan Flowchart dan Struktur Modul
 **Penjelasan alur**
