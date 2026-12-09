@@ -7,7 +7,10 @@ Kalkulator berbasis terminal yang dikembangkan bersama menggunakan Git dan GitHu
 
 
 ## Pendahuluan
-_Belum diisi — bagian Indriani._
+Kalkulator Python Kolaborasi adalah aplikasi kalkulator berbasis terminal (command line) yang ditulis dengan bahasa Python. Program ini membantu pengguna melakukan perhitungan sehari-hari, mulai dari operasi dasar hingga fungsi ilmiah, serta menyimpan riwayat perhitungannya.
+
+Proyek ini dibuat oleh tujuh mahasiswa sebagai tugas mata kuliah sekaligus sarana belajar berkolaborasi dengan Git dan GitHub. Setiap anggota mengerjakan satu modul pada branch tersendiri, lalu menggabungkannya ke branch `main` melalui Pull Request. Program hanya memakai pustaka standar Python, sehingga tidak memerlukan instalasi library tambahan.
+
 
 ## Fitur Utama
 - **Operasi dasar**: penjumlahan, pengurangan, perkalian, dan pembagian.
