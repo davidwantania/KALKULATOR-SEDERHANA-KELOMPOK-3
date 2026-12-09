@@ -24,7 +24,37 @@ _Belum diisi — bagian Indriani._
 _Belum diisi — bagian Prince._
 
 ## Panduan Menjalankan
-_Belum diisi — bagian Quentin._
+Jalankan perintah berikut di dalam folder proyek:
+
+```bash
+python main.py
+```
+
+Di Mac atau Linux, gunakan `python3 main.py` jika perintah di atas tidak dikenali.
+
+**Cara menggunakan**
+1. Ketik nomor menu (0-12), lalu tekan Enter.
+2. Masukkan angka sesuai permintaan di layar.
+3. Hasil ditampilkan dan otomatis dicatat ke riwayat.
+4. Ketik `0` untuk keluar.
+
+**Contoh sesi**
+
+```
+Pilih menu (0-12): 1
+
+-- Penjumlahan --
+Angka pertama : 12
+Angka kedua   : 8
+Hasil: 12 + 8 = 20
+```
+
+**Menjalankan unit test**
+
+```bash
+python -m unittest -v
+```
+
 
 ## Dokumentasi Teknis
 
