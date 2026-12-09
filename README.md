@@ -21,7 +21,24 @@ _Belum diisi — bagian Indriani._
 
 
 ## Panduan Instalasi
-_Belum diisi — bagian Prince._
+**Prasyarat**
+- Python 3.8 atau lebih baru (cek dengan `python --version`)
+- Git (cek dengan `git --version`)
+
+**Langkah instalasi**
+
+1. Unduh (clone) repository:
+   ```bash
+   git clone https://github.com/davidwantania/kalkulator-kolaborasi.git
+   ```
+2. Masuk ke folder proyek:
+   ```bash
+   cd kalkulator-kolaborasi
+   ```
+3. Tidak ada library tambahan yang perlu dipasang karena program hanya memakai pustaka standar Python, jadi tidak perlu `pip install`.
+
+Alternatif tanpa Git: klik tombol **Code → Download ZIP** di halaman repository, lalu ekstrak file ZIP tersebut.
+
 
 ## Panduan Menjalankan
 Jalankan perintah berikut di dalam folder proyek:
