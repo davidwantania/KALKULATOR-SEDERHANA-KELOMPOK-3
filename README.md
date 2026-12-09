@@ -10,7 +10,15 @@ Kalkulator berbasis terminal yang dikembangkan bersama menggunakan Git dan GitHu
 _Belum diisi — bagian Indriani._
 
 ## Fitur Utama
-_Belum diisi — bagian Nathalia._
+- **Operasi dasar**: penjumlahan, pengurangan, perkalian, dan pembagian.
+- **Operasi lanjutan**: pangkat, akar kuadrat, modulus (sisa bagi), dan persentase.
+- **Fungsi ilmiah**: faktorial, logaritma (basis 10 dan natural), serta sinus, cosinus, dan tangen dengan sudut dalam derajat.
+- **Riwayat perhitungan**: melihat, menyimpan ke file `riwayat_kalkulator.txt`, dan menghapus riwayat.
+- **Validasi input**: hanya menerima angka, mendukung koma sebagai pemisah desimal, dan meminta ulang jika input salah.
+- **Penanganan error**: pembagian dengan nol, akar bilangan negatif, logaritma dari nol atau negatif, dan tangen 90 derajat ditangani dengan pesan yang jelas.
+- **Menu interaktif**: seluruh fitur dipilih lewat menu bernomor.
+- **Unit test**: pengujian otomatis pada `test_kalkulator.py`.
+
 
 ## Panduan Instalasi
 _Belum diisi — bagian Prince._
