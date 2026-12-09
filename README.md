@@ -1,54 +1,39 @@
+# Judul Program
 # Kalkulator Python Kolaborasi
 
-Program kalkulator berbasis terminal (CLI) yang dikembangkan secara kolaboratif
-menggunakan Git dan GitHub untuk tugas mata kuliah.
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 
-## Fitur
-- Operasi dasar: tambah, kurang, kali, bagi
-- Operasi lanjutan: pangkat, akar kuadrat, modulus, persentase
-- Fungsi ilmiah: faktorial, logaritma (basis 10 dan natural), sinus, cosinus, tangen
-- Riwayat perhitungan (dapat disimpan ke file teks)
-- Validasi input dan penanganan error (mis. bagi nol)
+Kalkulator berbasis terminal yang dikembangkan bersama menggunakan Git dan GitHub.
 
-## Cara Menjalankan
-Prasyarat: Python 3.8 atau lebih baru.
 
-```bash
-git clone https://github.com/davidwantania/kalkulator-kolaborasi.git
-cd kalkulator-kolaborasi
-python main.py
-```
+## Pendahuluan
+_Belum diisi — bagian Indriani._
 
-Menjalankan unit test:
+## Fitur Utama
+_Belum diisi — bagian Nathalia._
 
-```bash
-python -m unittest -v
-```
+## Panduan Instalasi
+_Belum diisi — bagian Prince._
 
-## Struktur Proyek
+## Panduan Menjalankan
+_Belum diisi — bagian Quentin._
 
-| File | Fungsi | Pengerjaan |
-|------|--------|-----------|
-| `main.py` | Program utama & menu | Indriani Datu Mangin |
-| `operasi_dasar.py` | + - * / | Nathalia Caroline Lowongan |
-| `operasi_lanjutan.py` | pangkat, akar, modulus, persen | Prince Rafael Pilander |
-| `riwayat.py` | riwayat perhitungan | Quentin Evander Londah |
-| `validasi.py` | validasi input | David Rafael Wantania |
-| `fungsi_ilmiah.py` | faktorial, logaritma, trigonometri | Adila Mishafarrin |
-| `tampilan.py`, `test_kalkulator.py` | tampilan menu & unit test | Joenatan Josep Sarongsong |
+## Dokumentasi Teknis
 
-## Anggota Kelompok
+### Flowchart
+_Belum diisi — bagian Adila._
 
-| Nama | NIM | Peran |
-|------|-----|-------|
-| David Rafael Wantania | 260211060082 | Project Maintainer |
-| Indriani Datu Mangin | 260211060061 | Contributor |
-| Nathalia Caroline Lowongan | 260211060078 | Contributor |
-| Prince Rafael Pilander | 260211060080 | Contributor |
-| Quentin Evander Londah | 260211060081 | Contributor |
-| Adila Mishafarrin | 260211060084 | Contributor |
-| Joenatan Josep Sarongsong | 260211060089 | Contributor |
+### Penjelasan Flowchart dan Struktur Modul
+_Belum diisi — bagian Joenatan._
 
-## Alur Kolaborasi
-Setiap fitur dikerjakan di branch terpisah (`fitur/...`), lalu digabungkan ke
-branch `main` melalui Pull Request yang ditinjau oleh Project Maintainer.
+## Daftar Kontributor
+
+| No | Nama Lengkap | NIM | Akun GitHub | Peran |
+|----|--------------|-----|-------------|-------|
+| 1 | David Rafael Wantania | 260211060082 | [davidwantania](https://github.com/davidwantania) | Project Maintainer |
+| 2 | Indriani Datu Mangin | 260211060061 | [manginindrianiatu](https://github.com/manhinindrianidatu-lab) | Contributor |
+| 3 | Nathalia Caroline Lowongan | 260211060078 | [nathaliacaroline](https://github.com/nathaliacaroline121209-dev) | Contributor |
+| 4 | Prince Rafael Pilander | 260211060080 | [princepilander](https://github.com/princepilander026-coder) | Contributor |
+| 5 | Quentin Evander Londah | 260211060081 | [quentinlondah](https://github.com/quentinlondah026) | Contributor |
+| 6 | Adila Mishafarrin | 260211060084 | [adilamishafarrin](https://github.com/gottofan-dotcom) | Contributor |
+| 7 | Joenatan Josep Sarongsong | 260211060089 | [joenatansarongsong](https://github.com/natansarongsong-hub) | Contributor |
