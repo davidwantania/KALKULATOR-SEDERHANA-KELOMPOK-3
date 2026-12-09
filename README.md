@@ -24,7 +24,28 @@ _Belum diisi — bagian Quentin._
 _Belum diisi — bagian Adila._
 
 ### Penjelasan Flowchart dan Struktur Modul
-_Belum diisi — bagian Joenatan._
+**Penjelasan alur**
+
+1. Program dimulai dengan menampilkan banner dan menu utama.
+2. Pengguna memasukkan nomor menu. Jika bukan angka 0-12, program meminta input ulang.
+3. Jika pilihan `0`, program berhenti.
+4. Menu 1-9 adalah perhitungan (operasi dasar, lanjutan, persentase, dan fungsi ilmiah). Program meminta angka dan memvalidasinya.
+5. Jika perhitungan berhasil, hasil ditampilkan lalu dicatat ke riwayat. Jika gagal (misalnya bagi nol), pesan error ditampilkan.
+6. Menu 10-12 mengelola riwayat: melihat, menyimpan ke file, dan menghapus.
+7. Setelah setiap proses selesai, program kembali ke menu utama.
+
+**Struktur modul**
+
+| File | Tanggung jawab |
+|------|----------------|
+| `main.py` | Program utama, menu, dan alur |
+| `operasi_dasar.py` | Tambah, kurang, kali, bagi |
+| `operasi_lanjutan.py` | Pangkat, akar kuadrat, modulus, persentase |
+| `fungsi_ilmiah.py` | Faktorial, logaritma, sinus, cosinus, tangen |
+| `riwayat.py` | Pencatatan dan penyimpanan riwayat |
+| `validasi.py` | Validasi input pengguna |
+| `tampilan.py` | Banner, menu, dan format angka |
+| `test_kalkulator.py` | Unit test |
 
 ## Daftar Kontributor
 
